@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?ccsproject version="1.0"?>
+<projectOptions>
+	<ccsVariant value="50:Theia-based"/>
+	<ccsVersion value="70.4.0"/>
+	<deviceFamily value="TMS470"/>
+	<connection value="common/targetdb/connections/TIXDS110_Connection.xml"/>
+	<executableActions value=""/>
+	<createSlaveProjects value=""/>
+	<ignoreDefaultDeviceSettings value="true"/>
+	<ignoreDefaultCCSSettings value="true"/>
+	<templateProperties value="id=spiperipheral_LP_EM_CC2745R10_Q1_freertos_ticlang.projectspec.spiperipheral,buildProfile=release,isHybrid=true"/>
+	<activeTargetConfiguration value="targetConfigs/CC2745P10.ccxml"/>
+	<isTargetConfigurationManual value="false"/>
+	<origin value="/home/cminyard/ti/simplelink_lowpower_f3_sdk_9_14_02_16/examples/rtos/LP_EM_CC2745R10_Q1/drivers/spiperipheral/freertos/ticlang/spiperipheral_LP_EM_CC2745R10_Q1_freertos_ticlang.projectspec"/>
+	<filesToOpen value=""/>
+</projectOptions>
